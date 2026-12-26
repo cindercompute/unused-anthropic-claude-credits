@@ -1,0 +1,11 @@
+{
+  "provider": "Anthropic Console",
+  "isolation_unit": "Dedicated Workspace",
+  "initial_benchmark_cap_usd": 50,
+  "target_models": [
+    "claude-opus-5-6",
+    "claude-opus-5-5"
+  ],
+  "root_handoff_required": false,
+  "estimator_url": "https://cindercompute.com/unused-anthropic-claude-credits"
+}
